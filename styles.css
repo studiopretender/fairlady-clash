@@ -1931,7 +1931,7 @@ body::before {
 /* CONTENTS hub image cards */
 .contents-hub-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: clamp(14px, 2vw, 24px);
 }
 
@@ -1986,6 +1986,14 @@ body::before {
 .contents-hub-card:hover img {
   transform: scale(1.035);
   filter: saturate(1.1) contrast(1.05);
+}
+
+@media (min-width: 981px) {
+  .contents-hub-card span {
+    left: 6px;
+    right: 6px;
+    font-size: clamp(19px, 1.9vw, 28px);
+  }
 }
 
 @media (max-width: 980px) {
